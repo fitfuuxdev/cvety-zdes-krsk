@@ -18,14 +18,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20fill%3D'%23170C10'%2F%3E%3Crect%20x%3D'16'%20y%3D'16'%20width%3D'32'%20height%3D'32'%20transform%3D'rotate(45%2032%2032)'%20fill%3D'none'%20stroke%3D'%23E7A2B8'%20stroke-width%3D'2'%2F%3E%3Ctext%20x%3D'32'%20y%3D'42'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'26'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23E7A2B8'%3E%D0%A6%3C%2Ftext%3E%3C%2Fsvg%3E">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/app.css?v=14">
+<link rel="stylesheet" href="css/app.css?v=15">
 <style>
 :root{--gold:#E7A2B8;--gold2:#f1c9d6;--gold3:#986b79;--gold-rgb:231,162,184;--bg:#170C10;--bg-rgb:23,12,16;--onaccent:#15130c;--bg2:#1f1518;--card:#281e22;--card2:#33292d;--ink:#f8ebf0;--mut:#a0a4aa;--line:rgba(231,162,184,.24);--line2:rgba(255,255,255,.09);--disp:'Prata',Georgia,serif;--body:'Manrope',system-ui,sans-serif;--script:'Marck Script',cursive}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Florist","name":"Салон свежих букетов и композиций «Цветы Здесь»","url":"https://fitfuuxdev.github.io/cvety-zdes-krsk/","image":"https://fitfuuxdev.github.io/cvety-zdes-krsk/img/cvety-zdes-krsk/og.jpg","telephone":"+79960520825","address":{"@type":"PostalAddress","streetAddress":"Судостроительная улица, 27г","addressLocality":"Красноярск","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"55.983562","longitude":"92.826349"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"94","bestRating":"5"},"priceRange":"₽₽","openingHours":["Mo-Su 10:00-21:00"],"sameAs":["https://t.me/Cvety_Zdes","https://vk.ru/cvety_zdes_flowers","https://max.ru/join/KrRPYKYnG5Q7eREvSSj_MR1UBD0QHUNkxXe1Qd64gVE"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Цветы Здесь","item":"https://fitfuuxdev.github.io/cvety-zdes-krsk/"}]}</script>
 </head>
-<body data-style="c">
+<body data-style="e" data-anim="left" data-decor="sharp">
 
 <div id="pl" class="pl" aria-hidden="true"><span class="pl__mark">Ц</span><span class="pl__name">Цветы Здесь</span><span class="pl__bar"><i></i></span></div>
 <div id="prog" aria-hidden="true"></div>
@@ -74,6 +74,9 @@
         <figure class="hero__photo">
           <img src="img/cvety-zdes-krsk/hero-lg.webp" alt="Цветы Здесь — цветы в Красноярске" width="1440" height="810" fetchpriority="high">
           <span class="hero__sheen" aria-hidden="true"></span>
+        </figure>
+        <figure class="hero__photo hero__photo--sub" aria-hidden="true">
+          <img src="img/cvety-zdes-krsk/g01-sm.webp" alt="" loading="lazy" width="600" height="450">
         </figure>
       </div>
       <div class="hero__badge hero__badge--rating" data-par="-0.05"><b>★ 4,9</b><small>94 отзыва на 2ГИС</small></div>
@@ -162,11 +165,31 @@
   </div>
 </section>
 
+<section class="sec budgetsec" id="calc">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <div class="sec__tl"><span class="sec__num">04 · Калькулятор бюджета</span><h2>Подберём букет <em>под ваш бюджет</em></h2></div>
+      <p class="sec__lead">Двиньте ползунок — покажем, сколько позиций прайса укладывается в сумму, и подготовим сообщение для чата.</p>
+    </div>
+    <div class="budget" data-budget data-wa="" data-chat="https://t.me/Cvety_Zdes" data-qlabel="Написать в Telegram" data-prices="[1600,1800,2800,4030,15300,1390,2250,2360,3340,1400,1840,3600]">
+      <div class="budget__row">
+        <label class="budget__lab" for="bg-cvety-zdes-krsk">Ваш бюджет</label>
+        <input class="budget__range" id="bg-cvety-zdes-krsk" type="range" min="1000" max="20000" step="500" value="5000">
+        <output class="budget__out" data-bout>5 000 ₽</output>
+      </div>
+      <p class="budget__res" data-bres></p>
+      <div class="budget__act">
+        <a class="btn-gold" data-blink href="https://t.me/Cvety_Zdes" target="_blank" rel="noopener"><span>Написать в Telegram</span><i>→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="sec price" id="price">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">04 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">05 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
       <p class="sec__lead">12 позиций из прайса салона в 2ГИС. Выберите категорию — покажем состав и стоимость.</p>
     </div>
     <div data-tabs><div class="tabs" role="tablist"><button type="button" class="tb on" data-tab="g0" role="tab">Моно букеты</button><button type="button" class="tb" data-tab="g1" role="tab">Сборные</button><button type="button" class="tb" data-tab="g2" role="tab">Композиции</button></div><div class="panel on" data-panel="g0"><div class="plists"><ul class="plist"><li><span>Букет «Страсть»</span><b>1600 ₽</b></li><li><span>Букет «Нежность»</span><b>1800 ₽</b></li><li><span>Букет &quot;Ромашковое поле&quot;</span><b>2800 ₽</b></li><li><span>Букет «Любовь»</span><b>4030 ₽</b></li><li><span>Букет «51 красная Роза»</span><b>15300 ₽</b></li></ul></div></div><div class="panel" data-panel="g1"><div class="plists"><ul class="plist"><li><span>Букет «Вальс»</span><b>1390 ₽</b></li><li><span>Букет «Утренняя роса»</span><b>2250 ₽</b></li><li><span>Букет «Бархатный сезон»</span><b>2360 ₽</b></li><li><span>Букет «Весенняя мелодия»</span><b>3340 ₽</b></li></ul></div></div><div class="panel" data-panel="g2"><div class="plists"><ul class="plist"><li><span>Композиция «Комплимент»</span><b>1400 ₽</b></li><li><span>Композиция «подарок»</span><b>1840 ₽</b></li><li><span>Композиция «Радость»</span><b>3600 ₽</b></li></ul></div></div></div><p class="price-note">Цены из карточки 2ГИС на сегодня. Актуальную стоимость уточняйте в мессенджере или по телефону.</p>
@@ -176,7 +199,7 @@
 <section class="sec" id="photos">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">05 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">06 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
       <p class="sec__lead">146 фото в карточке 2ГИС — здесь лучшие из них. Нажмите на фото, чтобы открыть крупно.</p>
     </div>
     <div class="gal">
@@ -198,7 +221,7 @@
 <section class="sec sec--alt" id="reviews">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">06 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">07 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
       <p class="sec__lead">4,9 на 2ГИС · 94 оценки в карточке 2ГИС.</p>
     </div>
     <div class="revs">
@@ -215,7 +238,7 @@
 <section class="sec" id="how">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">07 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">08 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
     </div>
     <div class="steps">
       <div class="step" data-rv><span class="step__n">01</span><h3 class="step__t">Выбираете букет</h3><p class="step__d">Смотрите каталог и прайс на сайте или сразу пишете в мессенджер — подскажем, что подойдёт.</p></div>
@@ -229,7 +252,7 @@
 <section class="sec sec--alt" id="faq">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">08 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">09 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
     </div>
     <div class="faq">
       <details class="acc" data-rv>
@@ -255,7 +278,7 @@
 <section class="sec" id="contacts">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">09 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
+      <div class="sec__tl"><span class="sec__num">10 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
       <p class="sec__lead">Ответим в мессенджере или по телефону, предложим варианты и назовём цену.</p>
     </div>
     <div class="cont__grid">
@@ -293,6 +316,6 @@
   </div>
 </div>
 
-<script src="js/app.js?v=14" defer></script>
+<script src="js/app.js?v=15" defer></script>
 </body>
 </html>
